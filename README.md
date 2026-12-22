@@ -2,6 +2,8 @@
 
 <img src="public/blangkon-logo.png" alt="Blangkon Football" width="56">
 
+**[Live Demo](https://contextscout-v3.vercel.app/)**
+
 ContextScout is a historical football scouting workspace by Muhammad Rauf. It brings player exploration, contextual passing analysis and manual shortlist review into one browser. Use it to compare observed performances, understand where passes originate and prepare questions for video review.
 
 ![The workflow starts by finding Aaron Cresswell, opens his passing map, compares him with Adam Masina and places both players on a manual shortlist.](assets/demo/01_platform_walkthrough.gif)
